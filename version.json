@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.10",
-    "packageUrl":  "https://github.com/mrver7-dev/pitstop-pdv-updates/releases/download/prod-v1.0.10/SistemaConveniencia-prod-1.0.10.zip",
-    "sha256":  "17f54a7eca87d6eed2c92eff2a2f37033d92824ffe0233232b8f861df910250b",
-    "notes":  "Correcoes fiscais e melhorias de operacao\n\n- Corrigido o cancelamento de NFC-e com protocolo legado e versao correta do evento.\n- Normalizacao de nomes e descricoes de produtos antes do cadastro e da emissao.\n- Mensagens fiscais mais amigaveis para o operador.\n- Adicionado acesso ao log de erros fiscais no Gerenciamento.",
-    "publishedAtUtc":  "2026-11-12T14:47:54.6894193Z"
+    "version":  "1.0.11",
+    "packageUrl":  "https://github.com/mrver7-dev/pitstop-pdv-updates/releases/download/prod-v1.0.11/SistemaConveniencia-prod-1.0.11.zip",
+    "sha256":  "a82377955c43818d4436780b6d5ed40e46550ac2f400ddab33641fea741ab10d",
+    "notes":  "Correção do cancelamento de NFC-e em produção com o endpoint RecepcaoEvento4 da SEFAZ-SP. Mensagens de erro de cancelamento mais amigáveis.",
+    "publishedAtUtc":  "2026-11-23T13:27:20.9908720Z"
 }
