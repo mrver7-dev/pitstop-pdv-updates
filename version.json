@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.13",
-    "packageUrl":  "https://github.com/mrver7-dev/pitstop-pdv-updates/releases/download/prod-v1.0.13/SistemaConveniencia-prod-1.0.13.zip",
-    "sha256":  "ea47a21ae4ffb02d47ccc3ac77758bad6deeab1fb4197a5cb4c115004b66d8c4",
-    "notes":  "Corrige o espaco vazio no menu principal apos mover NF Pendentes e Cancelar Cupom para Gerenciamento.",
-    "publishedAtUtc":  "2026-12-10T21:04:24.8002295Z"
+    "version":  "1.0.14",
+    "packageUrl":  "https://github.com/mrver7-dev/pitstop-pdv-updates/releases/download/prod-v1.0.14/SistemaConveniencia-prod-1.0.14.zip",
+    "sha256":  "5ba50d3ca0047c9c42e745ca4ae4632569dc6de87521db2ba2635f77b2cc1a26",
+    "notes":  "Corrige o espaco vazio no menu principal apos mover NF Pendentes e Cancelar Cupom para Gerenciamento. Pacote higienizado sem arquivos locais de desenvolvimento.",
+    "publishedAtUtc":  "2026-12-10T21:05:52.8392140Z"
 }
