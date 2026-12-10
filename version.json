@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.12",
-    "packageUrl":  "https://github.com/mrver7-dev/pitstop-pdv-updates/releases/download/prod-v1.0.12/SistemaConveniencia-prod-1.0.12.zip",
-    "sha256":  "c3ad93bed2a2a9a637fc17c325309ac5f134f0d75768147657f33f9e100ab9f9",
-    "notes":  "Cadastro de categorias de produtos, ativacao e desativacao de categorias, vinculacao em lote de produtos e ajustes de layout.",
-    "publishedAtUtc":  "2026-12-10T20:31:55.2566139Z"
+    "version":  "1.0.13",
+    "packageUrl":  "https://github.com/mrver7-dev/pitstop-pdv-updates/releases/download/prod-v1.0.13/SistemaConveniencia-prod-1.0.13.zip",
+    "sha256":  "ea47a21ae4ffb02d47ccc3ac77758bad6deeab1fb4197a5cb4c115004b66d8c4",
+    "notes":  "Corrige o espaco vazio no menu principal apos mover NF Pendentes e Cancelar Cupom para Gerenciamento.",
+    "publishedAtUtc":  "2026-12-10T21:04:24.8002295Z"
 }
